@@ -3,16 +3,16 @@
   "content_id": "oop-python",
   "content_version": "1.0.0",
   "course_commit": "b16f5f599dca6e979ff3e2cce0c94661d670561f",
-  "generated_at": "2026-12-17T10:10:05Z",
+  "generated_at": "2026-12-17T10:15:14Z",
   "installation_id": "cc6c68d8-b816-4de9-ac28-fdba65a95772",
   "integrity_flags": [],
-  "log_head_hash": "e9cdbbd49aea6f3dc8b01ebe410ad751c9cc54382fa74629e0336ac1eb31679d",
-  "log_head_seq": 113,
-  "previous_commit": "91f784389062c9c2d8544282dccc6c6b76a8f61b",
-  "previous_snapshot_hash": "70228d8d94efcd020cdb2ac0f9e1eaca095e04a7cd46ce55662406fcb75fc804",
+  "log_head_hash": "53d8335558b02bed57bcb5678d183b1db2eb3d826adf954a94e601c947a67f4e",
+  "log_head_seq": 114,
+  "previous_commit": "27092d0d9f6f720aee9393617506f136c10a0f27",
+  "previous_snapshot_hash": "cc30c48f51454e1ca8439129dcdbf3095719627dd11839dde799f3f8d510bfba",
   "sealed_count": 0,
   "sealed_head_sha256": null,
-  "snapshot_id": "8e1f0d0f-88d2-4a85-942b-8c1d699befbe",
+  "snapshot_id": "e4ff5f2d-7715-45d8-b419-a6bda199a08f",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
@@ -626,9 +626,12 @@
           },
           {
             "activity_id": "m5-library-step5",
-            "attempts": 0,
-            "best_score": null,
-            "passed": false
+            "attempts": 1,
+            "best_score": {
+              "max": 3,
+              "score": 3
+            },
+            "passed": true
           },
           {
             "activity_id": "m5-linked-list",
@@ -700,7 +703,7 @@
             "passed": true
           }
         ],
-        "activities_passed": 10,
+        "activities_passed": 11,
         "activities_total": 15,
         "best_assessment": null,
         "module_id": "m5-dunder-methods"
@@ -816,7 +819,7 @@
         "module_id": "m6-advanced"
       }
     ],
-    "xp_total": 385
+    "xp_total": 391
   },
   "work_files": [
     "work/m1-classes-objects/m1-bank-account.py",
