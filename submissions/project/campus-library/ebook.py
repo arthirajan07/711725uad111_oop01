@@ -5,6 +5,9 @@ class EBook(Item):
         super().__init__(title, author)
         self.size = size
 
+    def borrow(self):
+        return True
+
     def describe(self):
         return f"{self.title} by {self.author} (e-book, {self.size} MB)"
 
