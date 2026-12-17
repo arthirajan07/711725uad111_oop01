@@ -16,4 +16,3 @@ blue.add("Ravi")
 
 print(red.members)
 print(blue.members)
-
